@@ -1,0 +1,123 @@
+.composer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-scale-10);
+  width: 100%;
+  min-height: 158px;
+  padding: var(--spacing-scale-20) var(--spacing-scale-20) var(--spacing-scale-20) var(--spacing-scale-25);
+  background: var(--surface-neutral-secondary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.composer:focus-within {
+  border-color: var(--border-neutral-strong);
+  box-shadow: var(--elevation-raised-small);
+}
+
+.topRow,
+.bottomRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-scale-10);
+}
+
+.bottomRow {
+  align-items: center;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  min-height: 42px;
+  max-height: 168px;
+  padding: 5px 0 0;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--foreground-neutral-primary);
+  font: var(--text-body-medium);
+  letter-spacing: var(--text-body-medium-tracking);
+  field-sizing: content;
+}
+
+.input::placeholder {
+  color: var(--foreground-neutral-secondary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+.send {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+.counter {
+  font: var(--text-body-medium);
+  color: var(--foreground-neutral-tertiary);
+}
+
+.files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.file {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 240px;
+  height: 28px;
+  padding: 0 6px 0 10px;
+  border: 1px solid var(--border-neutral-secondary);
+  border-radius: 10px;
+  font: var(--text-body-small);
+  letter-spacing: 0;
+  color: var(--foreground-neutral-primary);
+}
+
+.fileName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.removeFile {
+  display: flex;
+  padding: 2px;
+  border-radius: 50%;
+  color: var(--icon-neutral-secondary);
+}
+
+.removeFile:hover {
+  background: var(--surface-neutral-tertiary);
+}
+
+/* Figma Field/Composer State=Disabled (2004:303) */
+.disabled {
+  border-color: var(--border-neutral-secondary);
+}
+
+.disabled .input::placeholder,
+.disabled .counter {
+  color: var(--foreground-neutral-tertiary);
+}
+
+@media (max-width: 560px) {
+  .composer {
+    padding: var(--spacing-scale-15);
+  }
+}

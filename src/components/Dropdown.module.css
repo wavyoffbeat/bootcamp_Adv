@@ -1,0 +1,117 @@
+.root {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-scale-05);
+  padding: 0 var(--spacing-scale-10);
+  border: 0; /* Figma default has no stroke; open/hover use an inset ring so width stays fixed */
+  background: var(--surface-neutral-tertiary);
+  color: var(--foreground-neutral-secondary);
+  white-space: nowrap;
+  transition: box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.trigger:not(:disabled):hover {
+  box-shadow: inset 0 0 0 1px var(--border-neutral-primary);
+}
+
+.medium {
+  height: 32px;
+  font: var(--text-body-medium);
+  letter-spacing: var(--text-body-medium-tracking);
+}
+
+.small {
+  height: 28px;
+  font: var(--text-body-small);
+  letter-spacing: 0;
+}
+
+.select {
+  border-radius: var(--radius-control-large);
+}
+
+.scope {
+  border-radius: var(--radius-control-full);
+  color: var(--foreground-neutral-secondary);
+}
+
+.placeholder {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.trigger svg {
+  color: var(--icon-neutral-secondary);
+}
+
+.open,
+.open:not(:disabled):hover {
+  box-shadow: inset 0 0 0 1px var(--border-neutral-strong);
+}
+
+.open .chevron {
+  transform: rotate(180deg);
+}
+
+.chevron {
+  transition: transform var(--transition-fast);
+}
+
+/* Figma Search-06 sort chip (disabled) */
+.trigger:disabled {
+  background: var(--surface-neutral-primary);
+  box-shadow: inset 0 0 0 1px var(--border-neutral-secondary);
+  color: var(--foreground-neutral-tertiary);
+}
+
+.trigger:disabled svg {
+  color: var(--foreground-neutral-tertiary);
+}
+
+/* Figma `Menu/List` — 176px, padding 5, items 32px */
+.menu {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  z-index: 30;
+  width: 176px;
+  margin: 0;
+  padding: var(--spacing-scale-05);
+  list-style: none;
+  background: var(--surface-neutral-secondary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+  box-shadow: var(--elevation-raised-small);
+}
+
+.alignEnd {
+  left: auto;
+  right: 0;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 var(--spacing-scale-10);
+  border-radius: var(--radius-control-large);
+  font: var(--text-body-medium);
+  letter-spacing: var(--text-body-medium-tracking);
+  color: var(--foreground-neutral-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.activeOption {
+  background: var(--surface-neutral-tertiary);
+}
+
+.selected {
+  color: var(--foreground-neutral-primary);
+}

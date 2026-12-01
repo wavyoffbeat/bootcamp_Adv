@@ -1,0 +1,29 @@
+.app {
+  min-height: 100%;
+}
+
+.main {
+  min-height: 100vh;
+  margin-left: var(--sidebar-width);
+  padding: 0 24px;
+}
+
+.column {
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.disclaimer {
+  font: 400 12px/1.5 var(--font-family);
+  letter-spacing: 0;
+  color: var(--foreground-neutral-tertiary);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+    padding: 60px var(--page-gutter) 0;
+  }
+}

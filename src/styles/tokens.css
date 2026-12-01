@@ -1,0 +1,68 @@
+/*
+ * Design tokens — Figma Variables (file RhLtguEHZKRGEbKpZ8hR8V, light mode).
+ * Names mirror Figma variable names. Values marked "(ext)" are not Figma
+ * variables but recurring hard-coded values in the design, tokenized here.
+ */
+:root {
+  /* Surface */
+  --surface-neutral-primary: #f4f6f9;
+  --surface-neutral-secondary: #ffffff;
+  --surface-neutral-tertiary: #f1f4f8;
+  --surface-neutral-strong: #6a6e72;
+  --surface-neutral-inverse: #1a1a1a;
+  --surface-brand-primary: #5b3fe8;
+  --surface-success-primary: #2e7d51;
+
+  /* Foreground */
+  --foreground-neutral-primary: #1c1c1c;
+  --foreground-neutral-secondary: #6a6e72;
+  --foreground-neutral-tertiary: #a2a4a7;
+  --foreground-neutral-inverse: #ffffff;
+  --foreground-primary-gradation-highlight-from: #a13d99;
+  --foreground-primary-gradation-highlight-to: #7042db;
+  --foreground-primary-gradation-heading-from: #121212;
+  --foreground-primary-gradation-heading-via: #241c52;
+  --foreground-primary-gradation-heading-to: #5733eb;
+
+  /* Border */
+  --border-neutral-primary: #dae3ef;
+  --border-neutral-secondary: #eaeaea;
+  --border-neutral-strong: #c2cddd;
+
+  /* Icon */
+  --icon-neutral-secondary: #6a6e72;
+  --icon-neutral-inverse: #ffffff;
+  --icon-neutral-on-strong: #f1f4f8;
+
+  /* Spacing */
+  --spacing-scale-05: 5px;
+  --spacing-scale-10: 10px;
+  --spacing-scale-15: 15px;
+  --spacing-scale-20: 20px;
+  --spacing-scale-25: 25px;
+
+  /* Radius */
+  --radius-container-small: 8px; /* (ext) chart preview */
+  --radius-container-medium: 12px;
+  --radius-control-large: 14px;
+  --radius-control-full: 9999px;
+
+  /* Effect */
+  --elevation-raised-small: 0 1px 3px #00000038;
+
+  /* Typography — Figma text styles */
+  --font-family: 'Asta Sans', 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  --text-heading-h1: 700 28px/1 var(--font-family);
+  --text-body-medium: 400 14px/1.5 var(--font-family);
+  --text-body-medium-tracking: -0.28px;
+  --text-body-small: 400 13px/1.4 var(--font-family);
+  --text-label-small: 500 12px/1.5 var(--font-family);
+
+  /* Layout (ext) */
+  --sidebar-width: 76px;
+  --content-width: 756px;
+  --page-gutter: 16px;
+
+  /* Motion (ext — not defined in Figma) */
+  --transition-fast: 150ms ease;
+}

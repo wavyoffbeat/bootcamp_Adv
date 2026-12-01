@@ -1,0 +1,65 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-width: 0;
+  height: 112px;
+  padding: var(--spacing-scale-15);
+  text-align: left;
+  background: var(--surface-neutral-secondary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+  color: var(--foreground-neutral-secondary);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.card:not(:disabled):hover {
+  border-color: var(--border-neutral-strong);
+  box-shadow: var(--elevation-raised-small);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  font: var(--text-label-small);
+  letter-spacing: 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.line {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.icon {
+  color: var(--icon-neutral-secondary);
+}
+
+/* Figma Card/Prompt State=Disabled (2004:281) */
+.card:disabled {
+  border-color: var(--border-neutral-secondary);
+  color: var(--foreground-neutral-tertiary);
+}
+
+.card:disabled .icon {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.loading .text {
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading .text {
+    animation: none;
+  }
+}

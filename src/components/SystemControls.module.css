@@ -1,0 +1,88 @@
+.controls {
+  position: fixed;
+  top: 20px;
+  right: 12px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--foreground-neutral-tertiary);
+}
+
+.connected {
+  background: var(--surface-success-primary);
+}
+
+.statusLabel {
+  font: var(--text-label-small);
+  letter-spacing: 0;
+  color: var(--foreground-neutral-secondary);
+  white-space: nowrap;
+}
+
+/* Toggle — 60×28 */
+.toggle {
+  position: relative;
+  width: 60px;
+  height: 28px;
+  border-radius: var(--radius-control-full);
+  background: var(--surface-neutral-strong);
+  color: var(--icon-neutral-on-strong);
+  flex-shrink: 0;
+}
+
+.toggleIcon {
+  position: absolute;
+  top: 6px;
+  left: 10px;
+  display: flex;
+  transition: left var(--transition-fast);
+}
+
+.knob {
+  position: absolute;
+  top: 3px;
+  left: 35px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface-neutral-secondary);
+  box-shadow: var(--elevation-raised-small);
+  transition: left var(--transition-fast);
+}
+
+.dark .toggleIcon {
+  left: 34px;
+}
+
+.dark .knob {
+  left: 3px;
+}
+
+@media (max-width: 768px) {
+  .controls {
+    top: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .statusLabel {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+}

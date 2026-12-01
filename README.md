@@ -24,6 +24,15 @@ npm run build     # 타입 체크 + 프로덕션 빌드 (dist/)
 npm run preview   # 빌드 결과 미리보기
 ```
 
+## 웹 배포 (GitHub Pages)
+
+`main`에 push하면 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)이 빌드해서 GitHub Pages에 올립니다.
+
+- 주소: https://wavyoffbeat.github.io/bootcamp_Adv/
+- 최초 1회 설정: 저장소 **Settings → Pages → Build and deployment → Source: GitHub Actions**
+- 빌드는 상대 경로(`base: './'`)와 hash 라우팅을 써서 하위 경로에서도 별도 서버 설정 없이 동작합니다.
+- 저장소의 `index.html`을 직접 열면 빈 화면이 나옵니다. 위 주소나 `npm run dev`로 확인하세요.
+
 ## 화면 (hash 라우팅)
 
 | 경로 | 화면 | Figma 프레임 |

@@ -1,0 +1,144 @@
+.page {
+  padding: 140px 0 80px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-25);
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-15);
+}
+
+.title {
+  font: var(--text-heading-h1);
+  letter-spacing: 0;
+}
+
+.subtitle {
+  color: var(--foreground-neutral-tertiary);
+}
+
+/* Search Bar — border strong, radius 12, padding 10 10 10 20 */
+.searchBar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+  padding: var(--spacing-scale-10) var(--spacing-scale-10) var(--spacing-scale-10) var(--spacing-scale-20);
+  background: var(--surface-neutral-secondary);
+  border: 1px solid var(--border-neutral-primary);
+  border-radius: var(--radius-container-medium);
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+/* Figma Search-02/03 (interacting): border strong */
+.searchBar:focus-within {
+  border-color: var(--border-neutral-strong);
+  box-shadow: var(--elevation-raised-small);
+}
+
+.inputWrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+.searchIcon {
+  flex-shrink: 0;
+  color: var(--icon-neutral-secondary);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--foreground-neutral-primary);
+}
+
+.input::placeholder {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-scale-10);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-scale-10);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-scale-10);
+  min-height: 28px;
+}
+
+.sectionTitle {
+  font: var(--text-label-small);
+  letter-spacing: 0;
+  color: var(--foreground-neutral-secondary);
+}
+
+.resultCount {
+  font: var(--text-body-medium);
+  color: var(--foreground-neutral-primary);
+}
+
+.resultCount[data-loading='true'] {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-scale-10);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flipIcon svg {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding-top: 48px;
+  }
+}
+
+@media (max-width: 640px) {
+  .searchBar {
+    flex-wrap: wrap;
+    padding: var(--spacing-scale-10) var(--spacing-scale-10) var(--spacing-scale-10) var(--spacing-scale-15);
+  }
+  .inputWrap {
+    flex-basis: 100%;
+  }
+  .filters {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .filters > button {
+    margin-left: auto;
+  }
+}

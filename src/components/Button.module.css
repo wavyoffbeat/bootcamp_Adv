@@ -1,0 +1,85 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-scale-05);
+  padding: 0 var(--spacing-scale-10);
+  border-radius: var(--radius-control-full);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    filter var(--transition-fast);
+}
+
+/* Size */
+.medium {
+  height: 32px;
+  font: var(--text-body-medium);
+  letter-spacing: var(--text-body-medium-tracking);
+}
+.small {
+  height: 28px;
+  font: var(--text-body-small);
+  letter-spacing: 0;
+}
+.iconOnly {
+  padding: 0;
+}
+.medium.iconOnly {
+  width: 32px;
+}
+.small.iconOnly {
+  width: 28px;
+}
+
+/* Type */
+.main {
+  background: var(--surface-brand-primary);
+  color: var(--foreground-neutral-inverse);
+}
+.main:not(:disabled):hover {
+  filter: brightness(0.92);
+}
+
+.alternative {
+  background: var(--surface-neutral-tertiary);
+  color: var(--foreground-neutral-secondary);
+}
+.alternative:not(:disabled):hover {
+  background: var(--border-neutral-primary);
+}
+
+.outlined {
+  background: var(--surface-neutral-secondary);
+  border-color: var(--border-neutral-primary);
+  color: var(--foreground-neutral-secondary);
+}
+.outlined:not(:disabled):hover {
+  border-color: var(--border-neutral-strong);
+  color: var(--foreground-neutral-primary);
+}
+
+.ghost {
+  color: var(--foreground-neutral-secondary);
+}
+.ghost:not(:disabled):hover {
+  background: var(--surface-neutral-tertiary);
+  color: var(--foreground-neutral-primary);
+}
+
+/* State: Disabled — Figma 2004:157 / 2004:189 / 2004:221 */
+.button:disabled {
+  color: var(--foreground-neutral-tertiary);
+}
+.main:disabled,
+.alternative:disabled {
+  background: var(--surface-neutral-primary);
+}
+.outlined:disabled {
+  background: var(--surface-neutral-primary);
+  border-color: var(--border-neutral-secondary);
+}

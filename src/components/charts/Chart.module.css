@@ -1,0 +1,163 @@
+.chart {
+  position: relative;
+  width: 100%;
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.grid {
+  stroke: var(--border-neutral-secondary);
+  stroke-width: 1;
+}
+
+.axis {
+  font: 400 10px var(--font-family);
+  letter-spacing: 0;
+  fill: var(--foreground-neutral-tertiary);
+}
+
+.valueLabel {
+  font: 600 10px var(--font-family);
+  letter-spacing: 0;
+  fill: var(--surface-brand-primary);
+}
+
+/* Series colours (Figma uses brand / highlight-from / brand 40% / border) */
+.brand {
+  fill: var(--surface-brand-primary);
+  background: var(--surface-brand-primary);
+}
+.brandSoft {
+  fill: var(--surface-brand-primary);
+  background: var(--surface-brand-primary);
+  opacity: 0.28;
+}
+.brandMid {
+  fill: var(--surface-brand-primary);
+  background: var(--surface-brand-primary);
+  opacity: 0.4;
+}
+.magenta {
+  fill: var(--foreground-primary-gradation-highlight-from);
+  background: var(--foreground-primary-gradation-highlight-from);
+}
+.neutral {
+  fill: var(--border-neutral-primary);
+  background: var(--border-neutral-primary);
+}
+
+/* Legend overlay (top-left, 10px) */
+.legend {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: 400 10px var(--font-family);
+  letter-spacing: 0;
+  color: var(--foreground-neutral-secondary);
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.legendDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+/* Donut */
+.donut {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 0 4px 0 12px;
+}
+
+.donut svg {
+  width: 128px;
+  flex-shrink: 0;
+}
+
+.donutTotal {
+  font: 700 16px var(--font-family);
+  fill: var(--foreground-neutral-primary);
+}
+
+.donutCaption {
+  font: 400 10px var(--font-family);
+  fill: var(--foreground-neutral-tertiary);
+}
+
+.donutLegend {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: 400 12px var(--font-family);
+  letter-spacing: 0;
+  color: var(--foreground-neutral-secondary);
+}
+
+.donutLegend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.donutLegend .legendDot {
+  width: 8px;
+  height: 8px;
+}
+
+.donutLegendLabel {
+  flex: 1;
+}
+
+.donutLegendValue {
+  font-weight: 600;
+  color: var(--foreground-neutral-primary);
+}
+
+.line {
+  fill: none;
+  stroke: var(--surface-brand-primary);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.point {
+  fill: var(--surface-neutral-secondary);
+  stroke: var(--surface-brand-primary);
+  stroke-width: 1.2;
+}
+
+.pointLast {
+  fill: var(--surface-brand-primary);
+}
+
+.areaStart {
+  stop-color: var(--surface-brand-primary);
+  stop-opacity: 0.22;
+}
+
+.areaEnd {
+  stop-color: var(--surface-brand-primary);
+  stop-opacity: 0;
+}
